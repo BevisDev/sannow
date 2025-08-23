@@ -2,6 +2,15 @@
   "name": "sannow",
   "version": "0.1.0",
   "private": true,
+  "description": "SânNow - Online booking platform for sports courts in Vietnam.",
+  "author": {
+    "name": "BevisDev",
+    "email": "dev.binhtt@gmail.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BevisDev/sannow.git"
+  },
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
