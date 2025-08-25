@@ -1,0 +1,19 @@
+[
+  {
+    "id": "1",
+    "name": "Sân Cầu Lông Sunrise",
+    "sport": 1,
+    "imageUrl": "https://images.unsplash.com/photo-1593349481030-5cde3f4f7b69?q=80&w=1200&auto=format&fit=crop",
+    "location": "Quận 7, TP.HCM",
+    "distanceKm": 3.2,
+    "rating": 4.6,
+    "reviewCount": 128,
+    "pricePerHour": 120000,
+    "currency": "VND",
+    "slots": [
+      { "label": "08:00–09:00", "available": true },
+      { "label": "09:00–10:00", "available": false },
+      { "label": "10:00–11:00", "available": true }
+    ]
+  }
+]
