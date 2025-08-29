@@ -26,22 +26,22 @@ interface HttpError {
 
 const useGET = (req: Request): Response => {
   req.method = "GET";
-  return useApi(req);
+  return useAPI(req);
 };
 
 const usePOST = (req: Request): Response => {
   req.method = "POST";
-  return useApi(req);
+  return useAPI(req);
 };
 
 const usePUT = (req: Request): Response => {
   req.method = "PUT";
-  return useApi(req);
+  return useAPI(req);
 };
 
 const useDELETE = (req: Request): Response => {
   req.method = "PUT";
-  return useApi(req);
+  return useAPI(req);
 };
 
 /**
@@ -59,7 +59,7 @@ const useDELETE = (req: Request): Response => {
  *   isLoading: boolean
  * }} Fetch result.
  */
-const useApi = <T = any>(req: Request): Response<T> => {
+const useAPI = <T = any>(req: Request): Response<T> => {
   const [response, setResponse] = useState<Response<T>>({
     data: null,
     error: null,
@@ -169,6 +169,6 @@ function buildHeaders({ headers, body }: Request): Record<string, string> {
   return newHeaders;
 }
 
-export default useApi;
+export default useAPI;
 
 export { useGET, usePOST, usePUT, useDELETE };

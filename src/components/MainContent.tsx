@@ -1,7 +1,11 @@
+import CourtList from "./sections/CourtList";
+
 const MainContent = () => {
-  return <main>
-    
-  </main>;
+  return (
+    <main>
+      <CourtList />
+    </main>
+  );
 };
 
 export default MainContent;
